@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git checkout:*)",
+      "Skill(sp.tasks)",
+      "Bash(uv --version:*)",
+      "Bash(curl:*)",
+      "Bash(tar:*)",
+      "Bash(chmod:*)",
+      "Bash(./uv:*)",
+      "Bash(source:*)",
+      "Bash(ls:*)",
+      "Bash(.venv/Scripts/python.exe -m pip:*)",
+      "Bash(export PATH=\"$HOME/.cargo/bin:$HOME/.local/bin:$PATH\")",
+      "Bash(uv pip install:*)",
+      "Bash(cat:*)",
+      "Bash(uv.exe run:*)",
+      "Skill(sp.implement)",
+      "Bash(uv init:*)",
+      "Bash(uv add:*)",
+      "Bash(uv run:*)",
+      "Bash(bash:*)",
+      "Bash(git fetch:*)",
+      "Bash(pwsh:*)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run dev:*)",
+      "Bash(./node_modules/.bin/.next-*)",
+      "Bash(dev)",
+      "Bash(npx tsc:*)",
+      "Bash(pkill:*)",
+      "Bash(npm run build:*)",
+      "Bash(find:*)",
+      "Bash(git config:*)",
+      "Bash(git rev-parse:*)"
+    ]
+  }
+}
